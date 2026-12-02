@@ -1,0 +1,20 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Dependencies
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor files
+.vscode
+.idea
+.DS_Store
+
+# Build artifacts & caches
+*.tsbuildinfo
+vite.config.d.ts
+vite.config.js
