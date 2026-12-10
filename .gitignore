@@ -18,3 +18,13 @@ dist-ssr
 *.tsbuildinfo
 vite.config.d.ts
 vite.config.js
+
+# Local tooling & large generated media (video narration pipeline)
+.venv_tts/
+*.webm
+rec3_16k.wav
+rec3_words.json
+my_voice_sample.wav
+voice_cloned/
+voice/
+videos/Recording*.m4a
